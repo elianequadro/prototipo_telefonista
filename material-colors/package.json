@@ -39,7 +39,7 @@
     "grunt-cli": "^1.2.0",
     "rollup": "^0.40.2",
     "tape": "^4.6.3",
-    "tmp": "0.0.31"
+    "tmp": "0.2.6"
   },
   "homepage": "https://github.com/shuhei/material-colors",
   "keywords": [
